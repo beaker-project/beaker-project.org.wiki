@@ -23,5 +23,7 @@
 * Red Hat OSPO support is available to help building a community
 * plans to improve Beaker considerably, add Python 3 support, drop obsolete libraries, modernize UI, etc.
 * set up regular community meetings?
-* create project/issues to track the Red hat dissociation effort
+* create project/issues to track the Beaker / Red Hat dissociation effort
+    * https://github.com/orgs/beaker-project/projects/3
 * create wiki for meeting notes, etc.
+    * here!
