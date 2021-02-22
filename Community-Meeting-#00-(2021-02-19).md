@@ -1,4 +1,4 @@
-* Beaker goes community as it was put on LTS at Red Hat with no plans of further development
+* Beaker goes community as it was put on LTS at Red Hat with no plans for further development
     * fork repos and downstream CI at Red Hat
         * there’s no need for Dolphin anymore
     * OSCI infrastructure is gonna stay maintained the same as before
