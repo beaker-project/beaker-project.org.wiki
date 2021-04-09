@@ -7,4 +7,4 @@ Bring your topics.
 - Discussion are live in Restraint and Beaker. @StykMartin
 - Update GitHub organization ownership, since the Red Hat dissociation is done. @famousgarkin
 
-We will be [here](meet.google.com/boe-yevn-qax). Feel free to join.
+We will be [here](https://meet.google.com/boe-yevn-qax). Feel free to join.
