@@ -1,5 +1,7 @@
-## Date / Time: 
-## Link to meeting: 
+## Date / Time:
+September, 24th, 2021, at 4 p.m. GMT
+## Link to meeting:
+https://meet.google.com/gsq-tfvo-aca
 
 ## Topics
 ### [Renan] Pause in Beaker development in the last months, and where to go from now on
