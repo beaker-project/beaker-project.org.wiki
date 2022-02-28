@@ -6,7 +6,7 @@
 * Martin Styk (<mart.styk@gmail.com>)
 * Matej Dujava (<mdujava@gmail.com>)
 * Renan Barbosa (<renanrodrigo111@gmail.com>)
-* (<shayes@redhat.com>)
+* Sam Hayes (<shayes@redhat.com>)
 
 ## Topics
 ### Overall development plans from now on
